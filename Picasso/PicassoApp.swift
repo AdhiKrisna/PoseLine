@@ -1,17 +1,13 @@
-//
-//  PicassoApp.swift
-//  Picasso
-//
-//  Created by Made Vidyatma Adhi Krisna on 10/04/26.
-//
-
+         
 import SwiftUI
-
+import SwiftData
 @main
 struct PicassoApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
         }
+        // Daftarkan model agar bisa diakses di seluruh aplikasi
+        .modelContainer(for: [Category.self, PoseItem.self])
     }
 }
