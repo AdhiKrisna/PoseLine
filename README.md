@@ -1,8 +1,7 @@
-<img width="479" height="587" alt="Screenshot 2026-05-14 at 10 49 16" src="https://github.com/user-attachments/assets/ebc19448-5c43-4b2e-97d4-8bbf3a70611f" />
 # PoseLine
 
 <p align="center">
-  <img src="assets/images/poseline-logo.png" width="140"/>
+  <img src="assets/poseline-logo.png" width="140"/>
 </p>
 
 <p align="center">
@@ -72,10 +71,10 @@ PoseLine accelerates this workflow by:
 ## Screenshots
 
 <p align="center">
-  <img src="assets/exp1.png" width="260"/>
-  <img src="assets/showcase.png" width="260"/>
-  <img src="assets/home.png" width="260"/>
-  <img src="assets/exp2.png" width="260"/>
+  <img src="assets/exp1.PNG" width="260"/>
+  <img src="assets/showcase.HEIC" width="260"/>
+  <img src="assets/home.PNG" width="260"/>
+  <img src="assets/exp2.PNG" width="260"/>
 </p>
 
 ---
